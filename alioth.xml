@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Local manifest - POCO F3 (alioth, SM8250) / LineageOS 21 (Android 14)
+-->
+<manifest>
+    <remote name="github" fetch="https://github.com/" />
+
+    <!-- Device tree -->
+    <project path="device/xiaomi/alioth"
+             name="IzumiYouka/android_device_xiaomi_alioth"
+             revision="jm/align-a16" />
+    <project path="device/xiaomi/sm8250-common"
+             name="IzumiYouka/android_device_xiaomi_sm8250-common"
+             revision="jm/align-a16" />
+
+    <!-- Vendor blobs -->
+    <project path="vendor/xiaomi/alioth"
+             name="IzumiYouka/proprietary_vendor_xiaomi_alioth"
+             revision="a14/blob-upgrade-v816.0.5.0" />
+    <project path="vendor/xiaomi/sm8250-common"
+             name="IzumiYouka/proprietary_vendor_xiaomi_sm8250-common"
+             revision="jm/align-a16" />
+
+    <!-- Hardware (HAL vendor xiaomi) -->
+    <project path="hardware/xiaomi"
+             name="IzumiYouka/android_hardware_xiaomi"
+             revision="jm/align-a16" />
+
+    <!-- Kernel (Danda420 lineage, branch celestia punya alioth_defconfig) -->
+    <project path="kernel/xiaomi/sm8250"
+             name="IzumiYouka/kernel_xiaomi_sm8250-firefly"
+             revision="celestia" />
+
+    <!-- Extra tree (juga terdaftar di device/xiaomi/alioth/lineage.dependencies) -->
+    <project path="device/xiaomi/alioth-miuicamera"
+             name="IzumiYouka/android_device_xiaomi_alioth-miuicamera"
+             revision="a14/miuicamera-port" />
+    <project path="vendor/xiaomi/alioth-miuicamera"
+             name="IzumiYouka/android_vendor_xiaomi_alioth-miuicamera"
+             revision="a14/miuicamera-port" />
+    <project path="hardware/dolby"
+             name="IzumiYouka/android_hardware_dolby"
+             revision="a14/dolby-integration" />
+</manifest>
